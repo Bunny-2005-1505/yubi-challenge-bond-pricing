@@ -1,0 +1,15 @@
+{
+  "settlement_date": "2025-06-10",
+  "holidays": ["2025-06-19", "2025-07-04", "2025-09-01"],
+  "curve": {"tenors": [0.5, 1, 2, 5, 10, 30], "zeros": [0.0410, 0.0405, 0.0395, 0.0410, 0.0435, 0.0460]},
+  "bonds": [
+    {"id": "UST-4.25-2030", "issue": "2023-05-15", "maturity": "2030-05-15", "coupon": 0.0425, "freq": 2, "dc": "ACT/ACT ICMA", "bdc": "FOLLOWING", "clean_price": 99.50},
+    {"id": "CORP-7.25-2029", "issue": "2022-08-31", "maturity": "2029-08-31", "coupon": 0.0725, "freq": 2, "dc": "30/360", "bdc": "MODIFIED_FOLLOWING", "eom": true, "clean_price": 101.20},
+    {"id": "FRN-STYLE-QTR-2028", "issue": "2024-02-29", "maturity": "2028-02-29", "coupon": 0.0900, "freq": 4, "dc": "ACT/360", "bdc": "FOLLOWING", "eom": true, "clean_price": 98.75},
+    {"id": "ZERO-2027", "issue": "2024-01-01", "maturity": "2027-01-01", "coupon": 0.0, "freq": 0, "dc": "ACT/365F", "clean_price": 91.30},
+    {"id": "NCD-MONTHLY-2026", "issue": "2025-01-10", "maturity": "2026-01-10", "coupon": 0.1050, "freq": 12, "dc": "30E/360", "bdc": "FOLLOWING", "clean_price": 100.40},
+    {"id": "LONG-ANNUAL-2045", "issue": "2015-03-20", "maturity": "2045-03-20", "coupon": 0.0600, "freq": 1, "dc": "ACT/ACT ISDA", "bdc": "FOLLOWING", "clean_price": 104.10},
+    {"id": "STUB-FIRST-2031", "issue": "2025-04-20", "maturity": "2031-01-15", "coupon": 0.0800, "freq": 2, "dc": "30/360", "bdc": "FOLLOWING", "clean_price": 100.00},
+    {"id": "DISCOUNT-2035", "issue": "2020-11-30", "maturity": "2035-11-30", "coupon": 0.0200, "freq": 2, "dc": "30/360", "eom": true, "bdc": "FOLLOWING", "clean_price": 72.50}
+  ]
+}
