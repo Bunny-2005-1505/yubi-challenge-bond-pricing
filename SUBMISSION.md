@@ -4,8 +4,7 @@
 - **Institution:** Vellore Institute of Technology, AP
 - **Roll Number:** 23BCE9034
 - **GitHub Repository Link:** https://github.com/Bunny-2005-1505/yubi-challenge-bond-pricing
-- - **Target Commit Hash:** d6d1150 (code frozen; later commits change only this file)
-
+- **Target Commit Hash:** d6d1150 (code frozen; later commits change only this file)
 ## 1. Problem Definition
 Price fixed-income instruments deterministically and at high throughput from term sheets and market data, respecting day-count, schedule and calendar conventions, and quantify price sensitivity to yield and to demand.
 
